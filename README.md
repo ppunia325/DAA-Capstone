@@ -1,1 +1,2 @@
-# DAA-Capstone
+# Design-Analysis-Algorithm-Project
+Capstone Project
